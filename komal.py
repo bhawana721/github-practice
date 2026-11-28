@@ -1,0 +1,1 @@
+print("mt name is komal hatti")
